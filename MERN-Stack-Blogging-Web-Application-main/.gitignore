@@ -13,6 +13,14 @@ lerna-debug.log*
 dist
 dist-ssr
 *.local
+.env
+.env.*
+*.env
+*/config/config.env
+config.env
+build/
+dist/
+coverage/
 
 # Editor directories and files
 .vscode/*
